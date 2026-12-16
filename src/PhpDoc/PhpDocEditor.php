@@ -31,6 +31,7 @@ class PhpDocEditor
 
 	/**
 	 * @param callable(Node): (Node|Node[]|null) $callback
+	 * @param-immediately-invoked-callable $callback
 	 */
 	public function edit(\PhpParser\Node $node, callable $callback): void
 	{
